@@ -1,0 +1,51 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+.directory
+*~
+
+# Editores
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Respaldos y temporales
+*.bak
+*.bak-*
+*.orig
+*.tmp
+*.old
+*.log
+
+# Notas y archivos de trabajo (no van al sitio)
+*consejos*.md
+*quitados*.json
+*.nuevo.json
+*.merged.json
+fuentes-*.md
+notas/
+PROMPT-*.md
+
+# Fuentes de video/diseño (solo se publican los finales)
+video-src/
+src/
+frames/
+*.blend
+*.psd
+*.xcf
+*.kra
+*.fig
+
+# Secretos
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencias y builds (por si se agregan)
+node_modules/
+dist/
+.vercel/

@@ -1,17 +1,5 @@
 [
-    {
-        "nombre": "FUEGO Club Bar",
-        "tipo": "Buenos cócteles · No se aceptan reservas · Lugar para bailar",
-        "addres": "15, Blvr. De Los Heroes, San Salvador",
-        "telefono": "6670 7673",
-        "extraInf": {
-            "estrella": "3.8(65)",
-            "hora": " 2 a.m.",
-            "local": "Club nocturno",
-            "nombre": "FUEGO Club Bar"
-        }
-    },
-    {
+  {
         "nombre": "Club Baby's Spa",
         "tipo": "Chicas de 19 a 23 años. Chichas Muy Complacientes. Extras. Fetiches, Tríos, Oral Natural",
         "addres": " Colonia Escalón. pasaje itsmania # 125, San Salvador",
@@ -21,18 +9,6 @@
             "hora": "10:30 AM hasta las 12 Media Noche",
             "local": "Club Servicio Sexual",
             "nombre": "Club Baby's Spa"
-        }
-    },
-    {
-        "nombre": "Fussion Club El Salvador",
-        "tipo": "Buenos cócteles · Lugar para bailar",
-        "addres": "C. El Mirador 4837, San Salvador 1101",
-        "telefono": "7676 1421",
-        "extraInf": {
-            "estrella": "4.2(118)",
-            "hora": " 2 a.m.",
-            "local": "Club nocturno",
-            "nombre": "Fussion Club El Salvador"
         }
     },
     {
@@ -57,6 +33,30 @@
             "hora": "Lunes a jueves de 12.00 del medio día a 10 de la noche",
             "local": "Club Servicio Sexual",
             "nombre": "Rumores Club Bar"
+        }
+    }
+    {
+        "nombre": "FUEGO Club Bar",
+        "tipo": "Buenos cócteles · No se aceptan reservas · Lugar para bailar",
+        "addres": "15, Blvr. De Los Heroes, San Salvador",
+        "telefono": "6670 7673",
+        "extraInf": {
+            "estrella": "3.8(65)",
+            "hora": " 2 a.m.",
+            "local": "Club nocturno",
+            "nombre": "FUEGO Club Bar"
+        }
+    },
+    {
+        "nombre": "Fussion Club El Salvador",
+        "tipo": "Buenos cócteles · Lugar para bailar",
+        "addres": "C. El Mirador 4837, San Salvador 1101",
+        "telefono": "7676 1421",
+        "extraInf": {
+            "estrella": "4.2(118)",
+            "hora": " 2 a.m.",
+            "local": "Club nocturno",
+            "nombre": "Fussion Club El Salvador"
         }
     },
     {
@@ -970,6 +970,197 @@
             "local": "Bar",
             "nombre": "Club bar antojitos noy"
         }
+    },
+    {
+        "nombre": "AliVE",
+        "tipo": "Lounge bar · Nightclub · DJs · Zona VIP",
+        "addres": "Bulevar del Hipódromo, Zona Rosa, Col. San Benito, San Salvador",
+        "telefono": "2519 4015",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Jue a sáb 8:30 p.m. a 5 a.m.",
+            "local": "Club nocturno",
+            "nombre": "AliVE"
+        }
+    },
+    {
+        "nombre": "SPACE Night Life",
+        "tipo": "Discoteca · Show de luces · Reguetón",
+        "addres": "Bulevar del Hipódromo, Zona Rosa, San Salvador",
+        "telefono": "6133 6374",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Mié y jue 7 p.m. a 3 a.m. · Vie y sáb 7 p.m. a 5 a.m.",
+            "local": "Club nocturno",
+            "nombre": "SPACE Night Life"
+        }
+    },
+    {
+        "nombre": "Republik Bar",
+        "tipo": "Música en vivo · Pub irlandés · Conciertos",
+        "addres": "Calle La Reforma 243-247, San Salvador",
+        "telefono": "2240 0041",
+        "extraInf": {
+            "estrella": "4.6(2977)",
+            "hora": "Not found",
+            "local": "Bar",
+            "nombre": "Republik Bar"
+        }
+    },
+    {
+        "nombre": "Cadejo Brewing Company",
+        "tipo": "Cervecería artesanal · Terraza",
+        "addres": "Calle La Reforma 222, Zona Rosa, San Salvador",
+        "telefono": "2245 9390",
+        "extraInf": {
+            "estrella": "4.5(3004)",
+            "hora": "Not found",
+            "local": "Bar",
+            "nombre": "Cadejo Brewing Company"
+        }
+    },
+    {
+        "nombre": "Nómada",
+        "tipo": "Bar de cócteles · Terraza · Jardín",
+        "addres": "Calle Circunvalación 314, Antiguo Cuscatlán",
+        "telefono": "7289 7066",
+        "extraInf": {
+            "estrella": "4.5(601)",
+            "hora": "Mar a sáb desde 6 p.m.",
+            "local": "Bar",
+            "nombre": "Nómada"
+        }
+    },
+    {
+        "nombre": "Cervecería La 20 Zona Rosa",
+        "tipo": "Cervecería · Música",
+        "addres": "Calle La Reforma local 225, San Salvador",
+        "telefono": "2207 3429",
+        "extraInf": {
+            "estrella": "4.1(2745)",
+            "hora": "Not found",
+            "local": "Bar",
+            "nombre": "Cervecería La 20 Zona Rosa"
+        }
+    },
+    {
+        "nombre": "La Ataraxia",
+        "tipo": "Bar y parrilla · Música en vivo · Rock",
+        "addres": "Paseo Concepción, casa 5-4 entre 8 y 10 Av. Norte, Santa Tecla",
+        "telefono": "6164 7288",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Mar a sáb desde 5 p.m. (vie y sáb hasta 2 a.m.)",
+            "local": "Bar",
+            "nombre": "La Ataraxia"
+        }
+    },
+    {
+        "nombre": "Rocks El Salvador",
+        "tipo": "Bar urbano · Rock · Cócteles",
+        "addres": "Paseo El Carmen, Santa Tecla, La Libertad",
+        "telefono": "2229 1611",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Mié a sáb desde 5 p.m. (vie y sáb hasta 2 a.m.)",
+            "local": "Bar",
+            "nombre": "Rocks El Salvador"
+        }
+    },
+    {
+        "nombre": "Rumbas Live Music",
+        "tipo": "Música en vivo · DJ residente · Lugar para bailar",
+        "addres": "Paseo El Carmen, Santa Tecla",
+        "telefono": "7720 0771",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Todos los días 5 p.m. a 2 a.m.",
+            "local": "Bar",
+            "nombre": "Rumbas Live Music"
+        }
+    },
+    {
+        "nombre": "La Bonita Beach Club",
+        "tipo": "Beach club · DJs · Lugar para bailar",
+        "addres": "Playa El Tunco, La Libertad",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Not found",
+            "local": "Club nocturno",
+            "nombre": "La Bonita Beach Club"
+        }
+    },
+    {
+        "nombre": "Kakos Gastrobar",
+        "tipo": "Beach club · Nightclub · DJs",
+        "addres": "Playa El Tunco, La Libertad",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Not found",
+            "local": "Club nocturno",
+            "nombre": "Kakos Gastrobar"
+        }
+    },
+    {
+        "nombre": "Monkey Lala",
+        "tipo": "Pool bar · DJs · Lugar para bailar",
+        "addres": "Playa El Tunco, La Libertad",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Not found",
+            "local": "Bar",
+            "nombre": "Monkey Lala"
+        }
+    },
+    {
+        "nombre": "La Guitarra",
+        "tipo": "Bar · Música en vivo",
+        "addres": "Playa El Tunco, La Libertad",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Not found",
+            "local": "Bar",
+            "nombre": "La Guitarra"
+        }
+    },
+    {
+        "nombre": "Tipsy Vato",
+        "tipo": "Bar frente al mar · Nightlife",
+        "addres": "Playa El Tunco, La Libertad",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Not found",
+            "local": "Bar",
+            "nombre": "Tipsy Vato"
+        }
+    },
+    {
+        "nombre": "The Rooftop",
+        "tipo": "Rooftop · DJs · Cócteles",
+        "addres": "Colonia Escalón, San Salvador",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "Not found",
+            "local": "Club nocturno",
+            "nombre": "The Rooftop"
+        }
+    },
+    {
+        "nombre": "La 87 Bar & Lounge",
+        "tipo": "Bar lounge · DJs · Ritmos latinos",
+        "addres": "Colonia Escalón, San Salvador",
+        "telefono": "Not found number",
+        "extraInf": {
+            "estrella": "Not found",
+            "hora": "4 p.m. a 3 a.m.",
+            "local": "Bar",
+            "nombre": "La 87 Bar & Lounge"
+        }
     }
 ]
-
